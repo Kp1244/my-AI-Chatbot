@@ -36,7 +36,7 @@ if user_input:
     # Groq API call
     response = client.chat.completions.create(
         model="llama-3.3-70b-versatile",
-        messages=st.session_state["messages"]
+        messages=st.session_state["messages"][-10:]
     )
 
     # AI reply save અને show
