@@ -7,7 +7,7 @@ import os
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
-st.title("🤖 My AI Chatbot")
+st.title("🤖 KRISH AI Chatbot")
 st.write("Chat with AI — it remembers everything!")
 
 # Memory initialize
